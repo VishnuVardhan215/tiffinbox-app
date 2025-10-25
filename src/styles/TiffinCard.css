@@ -1,0 +1,44 @@
+.tiffin-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeIn 1s ease-in;
+}
+
+.tiffin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.tiffin-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tiffin-card h3 {
+  padding: 1rem;
+  font-size: 1.2rem;
+}
+
+.tiffin-card p {
+  padding: 0 1rem;
+  color: #ff6b35;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #e55a2b;
+}
